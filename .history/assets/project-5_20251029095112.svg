@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="#0f172a"/>
+  <rect x="60" y="60" width="680" height="330" rx="18" fill="#0b1221" stroke="#334155"/>
+  <rect x="96" y="100" width="560" height="200" rx="12" fill="url(#g5)" opacity=".35"/>
+  <text x="380" y="220" fill="#fff" font-family="monospace" font-size="24" text-anchor="middle">ABC → DEF</text>
+</svg>
+

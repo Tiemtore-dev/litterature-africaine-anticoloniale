@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio – Votre Nom</title>
+    <meta name="description" content="Portfolio moderne présentant mes projets, compétences et expériences." />
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- Open Graph / SEO -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Portfolio – Votre Nom" />
+    <meta property="og:description" content="Portfolio moderne présentant mes projets, compétences et expériences." />
+    <meta property="og:image" content="/assets/og-image.svg" />
+    <meta property="og:url" content="https://example.com" />
+    <link rel="canonical" href="https://example.com" />
+
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <header class="site-header" data-elevate>
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="Accueil">
+          <span class="logo" aria-hidden="true">🔒</span>
+          <span class="brand-text">Votre Nom</span>
+        </a>
+        <nav class="nav" aria-label="Navigation principale">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+            <span class="sr-only">Ouvrir le menu</span>
+            ☰
+          </button>
+          <ul id="nav-menu" class="nav-list">
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <button id="theme-toggle" class="theme-toggle" aria-label="Basculer thème">
+                <span class="sun" aria-hidden="true">☀️</span>
+                <span class="moon" aria-hidden="true">🌙</span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero container" id="hero">
+        <div class="hero-content" data-reveal>
+          <h1>Cybersécurité et IA: analyser, protéger, automatiser</h1>
+          <p class="lead">
+            Ingénieur passionné par la cybersécurité et l'IA, je conçois des outils d'analyse, d'automatisation et de détection.
+          </p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#projects">Voir mes projets</a>
+            <a class="btn ghost" href="#contact">Me contacter</a>
+          </div>
+          <div class="hero-badges">
+            <span class="badge">Disponible pour missions</span>
+            <span class="badge">Remote / Hybride</span>
+            <span class="badge">Cybersécurité</span>
+            <span class="badge">IA / ML</span>
+          </div>
+        </div>
+        <div class="hero-visual" data-reveal>
+          <div class="glass-card">
+            <img src="./assets/profile.svg" alt="Photo de profil" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="about">
+        <header class="section-head" data-reveal>
+          <h2>À propos</h2>
+          <p>Je conçois des solutions utiles et fiables autour de la cybersécurité et de l'IA, de la détection d'anomalies à l'automatisation.</p>
+        </header>
+        <div class="about-grid">
+          <div class="about-text" data-reveal>
+            <p>
+              Avec X années d'expérience, j'ai travaillé sur des applications web à grande échelle, des sites vitrines et des outils internes.
+              Je privilégie les interfaces claires, l'accessibilité, et une base de code robuste.
+            </p>
+            <ul class="highlights">
+              <li>Performance et Web Vitals</li>
+              <li>Accessibilité (WCAG)</li>
+              <li>Cybersécurité (OWASP, durcissement, bonnes pratiques)</li>
+              <li>IA/ML (LLMs, intégrations, évaluation)</li>
+              <li>Design Systems et composants</li>
+              <li>CI/CD et bonnes pratiques</li>
+            </ul>
+          </div>
+          <div class="about-cards" data-reveal>
+            <article class="info-card">
+              <h3>Stack</h3>
+              <p>Python, IA/ML, Sécurité offensive/défensive, Linux, Réseaux</p>
+            </article>
+            <article class="info-card">
+              <h3>Valeurs</h3>
+              <p>Clarté, simplicité, collaboration, impact mesurable</p>
+            </article>
+            <article class="info-card">
+              <h3>Actuellement</h3>
+              <p>Ouvert à des missions IA & sécurité (freelance/CDI)</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="projects">
+        <header class="section-head" data-reveal>
+          <h2>Projets sélectionnés</h2>
+          <p>Quelques réalisations récentes dont je suis fier.</p>
+        </header>
+        <div class="projects-grid">
+          <article class="project-card" data-reveal>
+            <img src="./assets/project-1.svg" alt="Scanner de ports" loading="lazy" />
+            <div class="project-body">
+              <h3>Scanner de ports rapide</h3>
+              <p>Découverte de services sur un hôte via scan TCP multi‑thread.</p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>Réseau</li>
+                <li>Threading</li>
+              </ul>
+              <div class="actions">
+                <a href="./projects/port_scanner.py" class="btn small">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-reveal>
+            <img src="./assets/project-2.svg" alt="Classifieur Naïf Bayes" loading="lazy" />
+            <div class="project-body">
+              <h3>Classifieur de texte (Naïf Bayes)</h3>
+              <p>Modèle IA minimal sans dépendances pour classer des textes.</p>
+              <ul class="tags">
+                <li>IA/ML</li>
+                <li>Python</li>
+                <li>Texte</li>
+              </ul>
+              <div class="actions">
+                <a href="./projects/naive_bayes_classifier.py" class="btn small">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-reveal>
+            <img src="./assets/project-3.svg" alt="Audit mot de passe" loading="lazy" />
+            <div class="project-body">
+              <h3>Audit de robustesse des mots de passe</h3>
+              <p>Évalue la force d'un mot de passe via règles et entropie.</p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>Sécurité</li>
+                <li>CLI</li>
+              </ul>
+              <div class="actions">
+                <a href="./projects/password_strength_checker.py" class="btn small">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-reveal>
+            <img src="./assets/project-4.svg" alt="Analyseur d'URL" loading="lazy" />
+            <div class="project-body">
+              <h3>Analyseur d'URL</h3>
+              <p>Évalue les URLs via heuristiques de sécurité (TLD, @, IP, mots‑clés).</p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>Sécurité</li>
+                <li>URL</li>
+              </ul>
+              <div class="actions">
+                <a href="./projects/url_analyzer.py" class="btn small">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-reveal>
+            <img src="./assets/project-5.svg" alt="Chiffrement Vigenère" loading="lazy" />
+            <div class="project-body">
+              <h3>Chiffrement Vigenère</h3>
+              <p>Chiffrement/déchiffrement minimaliste (algorithme polyalphabétique).</p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>Cryptographie</li>
+                <li>CLI</li>
+              </ul>
+              <div class="actions">
+                <a href="./projects/simple_cipher.py" class="btn small">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="skills">
+        <header class="section-head" data-reveal>
+          <h2>Compétences</h2>
+          <p>Les outils et technologies que j'utilise au quotidien.</p>
+        </header>
+        <ul class="skills" data-reveal>
+          <li>Python</li>
+          <li>Cybersécurité</li>
+          <li>IA/ML</li>
+          <li>Réseaux</li>
+          <li>Linux</li>
+          <li>Bash</li>
+          <li>Git</li>
+          <li>Automatisation</li>
+          <li>Cryptographie</li>
+          <li>Data Processing</li>
+          <li>OSINT</li>
+        </ul>
+      </section>
+
+      <section class="section container" id="contact">
+        <header class="section-head" data-reveal>
+          <h2>Contact</h2>
+          <p>Parlons de votre projet ou de votre équipe.</p>
+        </header>
+        <div class="contact-grid">
+          <form class="contact-form" action="mailto:you@example.com" method="post" enctype="text/plain" data-reveal>
+            <div class="field">
+              <label for="name">Nom</label>
+              <input id="name" name="name" type="text" required autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required autocomplete="email" />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="btn primary" type="submit">Envoyer</button>
+          </form>
+          <div class="contact-aside" data-reveal>
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:you@example.com" class="social-link" aria-label="Email">
+                  <svg class="social-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                  <span>you@example.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com" target="_blank" rel="noreferrer noopener" class="social-link" aria-label="LinkedIn">
+                  <svg class="social-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com" target="_blank" rel="noreferrer noopener" class="social-link" aria-label="GitHub">
+                  <svg class="social-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </li>
+              <li>
+                <a href="/assets/cv.pdf" target="_blank" rel="noreferrer noopener" class="social-link" aria-label="CV">
+                  <svg class="social-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="16" y1="13" x2="8" y2="13"/>
+                    <line x1="16" y1="17" x2="8" y2="17"/>
+                    <polyline points="10 9 9 9 8 9"/>
+                  </svg>
+                  <span>Télécharger le CV</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Votre Nom. Tous droits réservés.</p>
+        <a href="#hero" class="back-to-top">Haut de page ↑</a>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+  </html>
+
+

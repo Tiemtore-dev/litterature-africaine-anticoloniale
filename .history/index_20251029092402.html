@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio – Votre Nom</title>
+    <meta name="description" content="Portfolio moderne présentant mes projets, compétences et expériences." />
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- Open Graph / SEO -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Portfolio – Votre Nom" />
+    <meta property="og:description" content="Portfolio moderne présentant mes projets, compétences et expériences." />
+    <meta property="og:image" content="/assets/og-image.png" />
+    <meta property="og:url" content="https://example.com" />
+    <link rel="canonical" href="https://example.com" />
+
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <header class="site-header" data-elevate>
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="Accueil">
+          <span class="logo" aria-hidden="true">◆</span>
+          <span class="brand-text">Votre Nom</span>
+        </a>
+        <nav class="nav" aria-label="Navigation principale">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+            <span class="sr-only">Ouvrir le menu</span>
+            ☰
+          </button>
+          <ul id="nav-menu" class="nav-list">
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <button id="theme-toggle" class="theme-toggle" aria-label="Basculer thème">
+                <span class="sun" aria-hidden="true">☀️</span>
+                <span class="moon" aria-hidden="true">🌙</span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero container" id="hero">
+        <div class="hero-content" data-reveal>
+          <h1>Concevoir et construire des expériences numériques élégantes</h1>
+          <p class="lead">
+            Développeur front‑end passionné par les interfaces performantes, accessibles et raffinées.
+          </p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#projects">Voir mes projets</a>
+            <a class="btn ghost" href="#contact">Me contacter</a>
+          </div>
+          <div class="hero-badges">
+            <span class="badge">Disponible pour missions</span>
+            <span class="badge">Remote / Hybride</span>
+          </div>
+        </div>
+        <div class="hero-visual" data-reveal>
+          <div class="glass-card">
+            <img src="./assets/profile.svg" alt="Photo de profil" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="about">
+        <header class="section-head" data-reveal>
+          <h2>À propos</h2>
+          <p>Je transforme des idées en produits utiles, esthétiques et maintenables.</p>
+        </header>
+        <div class="about-grid">
+          <div class="about-text" data-reveal>
+            <p>
+              Avec X années d'expérience, j'ai travaillé sur des applications web à grande échelle, des sites vitrines et des outils internes.
+              Je privilégie les interfaces claires, l'accessibilité, et une base de code robuste.
+            </p>
+            <ul class="highlights">
+              <li>Performance et Web Vitals</li>
+              <li>Accessibilité (WCAG)</li>
+              <li>Design Systems et composants</li>
+              <li>CI/CD et bonnes pratiques</li>
+            </ul>
+          </div>
+          <div class="about-cards" data-reveal>
+            <article class="info-card">
+              <h3>Stack</h3>
+              <p>TypeScript, React, Next.js, Node.js, Tailwind CSS</p>
+            </article>
+            <article class="info-card">
+              <h3>Valeurs</h3>
+              <p>Clarté, simplicité, collaboration, impact mesurable</p>
+            </article>
+            <article class="info-card">
+              <h3>Actuellement</h3>
+              <p>Ouvert aux opportunités freelance et CDI</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="projects">
+        <header class="section-head" data-reveal>
+          <h2>Projets sélectionnés</h2>
+          <p>Quelques réalisations récentes dont je suis fier.</p>
+        </header>
+        <div class="projects-grid">
+          <article class="project-card" data-reveal>
+            <img src="./assets/project-1.svg" alt="Aperçu projet 1" loading="lazy" />
+            <div class="project-body">
+              <h3>Dashboard Analytique</h3>
+              <p>Visualisation temps réel, filtres avancés, et export de rapports.</p>
+              <ul class="tags">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>D3.js</li>
+              </ul>
+              <div class="actions">
+                <a href="#" class="btn small">Voir</a>
+                <a href="#" class="btn small ghost">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-reveal>
+            <img src="./assets/project-2.svg" alt="Aperçu projet 2" loading="lazy" />
+            <div class="project-body">
+              <h3>Site e‑commerce</h3>
+              <p>Performant, SEO‑friendly, paiement sécurisé et CMS headless.</p>
+              <ul class="tags">
+                <li>Next.js</li>
+                <li>Stripe</li>
+                <li>Headless CMS</li>
+              </ul>
+              <div class="actions">
+                <a href="#" class="btn small">Voir</a>
+                <a href="#" class="btn small ghost">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-reveal>
+            <img src="./assets/project-3.svg" alt="Aperçu projet 3" loading="lazy" />
+            <div class="project-body">
+              <h3>Design System</h3>
+              <p>Bibliothèque de composants accessible, thèmes, documentation Storybook.</p>
+              <ul class="tags">
+                <li>Storybook</li>
+                <li>Tailwind</li>
+                <li>TS</li>
+              </ul>
+              <div class="actions">
+                <a href="#" class="btn small">Voir</a>
+                <a href="#" class="btn small ghost">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="skills">
+        <header class="section-head" data-reveal>
+          <h2>Compétences</h2>
+          <p>Les outils et technologies que j'utilise au quotidien.</p>
+        </header>
+        <ul class="skills" data-reveal>
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>TypeScript</li>
+          <li>React</li>
+          <li>Next.js</li>
+          <li>Node.js</li>
+          <li>Git</li>
+          <li>CI/CD</li>
+          <li>Testing</li>
+          <li>SEO</li>
+          <li>Accessibilité</li>
+        </ul>
+      </section>
+
+      <section class="section container" id="contact">
+        <header class="section-head" data-reveal>
+          <h2>Contact</h2>
+          <p>Parlons de votre projet ou de votre équipe.</p>
+        </header>
+        <div class="contact-grid">
+          <form class="contact-form" action="mailto:you@example.com" method="post" enctype="text/plain" data-reveal>
+            <div class="field">
+              <label for="name">Nom</label>
+              <input id="name" name="name" type="text" required autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required autocomplete="email" />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="btn primary" type="submit">Envoyer</button>
+          </form>
+          <div class="contact-aside" data-reveal>
+            <ul class="contact-links">
+              <li><a href="mailto:you@example.com">you@example.com</a></li>
+              <li><a href="https://www.linkedin.com" target="_blank" rel="noreferrer noopener">LinkedIn</a></li>
+              <li><a href="https://github.com" target="_blank" rel="noreferrer noopener">GitHub</a></li>
+              <li><a href="/assets/cv.pdf" target="_blank" rel="noreferrer noopener">Télécharger le CV</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Votre Nom. Tous droits réservés.</p>
+        <a href="#hero" class="back-to-top">Haut de page ↑</a>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+  </html>
+
+

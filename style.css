@@ -1,0 +1,586 @@
+/* Variables CSS */
+:root {
+    --primary-color: #8B4513;
+    --secondary-color: #D2691E;
+    --accent-color: #CD853F;
+    --light-color: #F5F5DC;
+    --dark-color: #2F1B0C;
+    --text-color: #333;
+    --white: #FFF;
+    --shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Reset et styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--light-color);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background-color: var(--dark-color);
+    color: var(--white);
+    padding: 1rem 0;
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--white);
+}
+
+.logo span {
+    color: var(--accent-color);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 2rem;
+}
+
+nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+/* Boutons */
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--secondary-color);
+}
+
+.btn-outline {
+    display: inline-block;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.btn-outline:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+/* Sections */
+section {
+    padding: 4rem 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.section-title:after {
+    content: '';
+    position: absolute;
+    width: 80px;
+    height: 3px;
+    background-color: var(--primary-color);
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Grille des auteurs */
+.authors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.author-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s;
+}
+
+.author-card:hover {
+    transform: translateY(-10px);
+}
+
+.author-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.author-info {
+    padding: 1.5rem;
+}
+
+.author-info h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.author-dates {
+    color: var(--secondary-color);
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.author-links {
+    margin-top: 1rem;
+}
+
+/* Section Revues */
+.journals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.journal-card {
+    display: flex;
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.journal-img {
+    flex: 1;
+}
+
+.journal-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.journal-info {
+    flex: 2;
+    padding: 1.5rem;
+}
+
+.journal-info h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+/* Section Œuvres */
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.work-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: var(--shadow);
+    border-left: 5px solid var(--primary-color);
+    transition: transform 0.3s;
+}
+
+.work-card:hover {
+    transform: translateY(-5px);
+}
+
+.work-content h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.work-author {
+    color: var(--secondary-color);
+    font-weight: bold;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+/* Section Citations */
+.citations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.citation-card {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    position: relative;
+}
+
+.citation-card blockquote {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-bottom: 1.5rem;
+    color: var(--dark-color);
+}
+
+.citation-card cite {
+    display: block;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* Section Réflexion */
+.section-reflexion {
+    background: linear-gradient(135deg, var(--light-color) 0%, #e8dcc8 100%);
+    padding: 5rem 0;
+}
+
+.reflexion-content {
+    background-color: var(--white);
+    padding: 3rem;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.reflexion-intro {
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.reflexion-intro p {
+    font-size: 1.15rem;
+    line-height: 1.9;
+    text-align: justify;
+    color: var(--dark-color);
+    font-style: italic;
+}
+
+.reflexion-section {
+    margin-bottom: 2.5rem;
+    padding: 2rem;
+    background-color: var(--light-color);
+    border-radius: 6px;
+    border-left: 4px solid var(--secondary-color);
+}
+
+.reflexion-section h3 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+.reflexion-section p {
+    margin-bottom: 1.2rem;
+    text-align: justify;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.reflexion-conclusion {
+    margin-top: 3rem;
+    padding: 2.5rem;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: var(--white);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(139, 69, 19, 0.3);
+}
+
+.reflexion-conclusion p {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    text-align: justify;
+    margin: 0;
+}
+
+.reflexion-conclusion strong {
+    font-size: 1.15rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Section Ressources */
+.resources-list {
+    list-style: none;
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.resources-list li {
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.resources-list li:last-child {
+    border-bottom: none;
+}
+
+.resources-list a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+.resources-list a:hover {
+    color: var(--secondary-color);
+}
+
+/* Hover Effects */
+
+/* Author Hover */
+.author-img-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.hover-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(47, 27, 12, 0.9); /* Dark brown overlay */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    padding: 1rem;
+}
+
+.author-img-container:hover .hover-overlay {
+    opacity: 1;
+}
+
+.hover-text {
+    color: var(--white);
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+/* Work Hover */
+.work-card {
+    position: relative;
+    overflow: hidden; /* Ensure overlay stays within rounded corners */
+}
+
+.work-card::after {
+    content: attr(data-resume);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(139, 69, 19, 0.98); /* Increased opacity for better readability */
+    color: var(--white);
+    padding: 1.5rem; /* Adjusted padding */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 1rem; /* Slightly smaller font for longer text */
+    line-height: 1.5;
+    font-style: italic;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+    z-index: 5;
+    box-sizing: border-box; /* Ensure padding is included in width/height */
+}
+
+.work-card:hover::after {
+    opacity: 1;
+}
+
+/* Section Introduction */
+.section-introduction {
+    background-color: var(--white);
+    padding: 4rem 0;
+}
+
+.introduction-content {
+    background-color: var(--light-color);
+    padding: 3rem;
+    border-radius: 8px;
+    border-left: 5px solid var(--primary-color);
+    box-shadow: var(--shadow);
+}
+
+.introduction-content p {
+    margin-bottom: 1.5rem;
+    text-align: justify;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.introduction-content ul {
+    list-style-type: disc;
+    margin-left: 2rem;
+    margin-top: 1.5rem;
+}
+
+.introduction-content ul li {
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+/* Section Synthèse */
+.synthese-content {
+    background-color: var(--white);
+    padding: 3rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.synthese-block, .commentary-block {
+    margin-bottom: 3rem;
+}
+
+.synthese-block:last-child, .commentary-block:last-child {
+    margin-bottom: 0;
+}
+
+.synthese-block h3, .commentary-block h3 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+}
+
+.synthese-block ul {
+    list-style-type: disc;
+    margin-left: 2rem;
+    margin-top: 1rem;
+}
+
+.synthese-block ul li {
+    margin-bottom: 1rem;
+}
+
+.synthese-block p {
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+.commentary-block {
+    background-color: var(--light-color);
+    padding: 2rem;
+    border-left: 5px solid var(--secondary-color);
+    border-radius: 4px;
+}
+
+.commentary-block p {
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark-color);
+    color: var(--white);
+    padding: 3rem 0 1rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-column h3 {
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-column ul li a {
+    color: var(--light-color);
+    text-decoration: none;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+    }
+
+    nav ul {
+        margin-top: 1rem;
+    }
+
+    nav ul li {
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+
+    .journal-card {
+        flex-direction: column;
+    }
+}
